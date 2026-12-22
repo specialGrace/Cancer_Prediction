@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+data/
+*.csv
+*.xlsx
+*.keras
+*.h5
+*.pkl
+*.pt
+*.pth
+*.joblib
+.ipynb_checkpoints/
+.env
